@@ -1,4 +1,4 @@
-This project was started as fork of [`colorette`] 2.0.2 because of API changes in `2.x` branch.
+This project was started as fork of [`colorette`](https://github.com/jorgebucaran/colorette) 2.0.2 because of API changes in `2.x` branch.
 
 Current API differences:
 1. Colors support detection for top-level color functions (`colorette` later do the same).
