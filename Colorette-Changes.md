@@ -9,3 +9,4 @@ Current API differences:
 6. Universal browser/Node.js project support.
 7. Build scripts was replaced to manually created ESM/CJS dual package for smaller package size.
 8. `createColors` API changes.
+9. Test project for old Node.js versions to be able to replace `chalk` in big projects.
