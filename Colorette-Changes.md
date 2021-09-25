@@ -1,5 +1,7 @@
 This project was started as fork of [`colorette`](https://github.com/jorgebucaran/colorette) 2.0.2 because of API changes in `2.x` branch.
 
+To respect origin project we mention the author and project in the first line of `README.md`. Nano Colors repository contains `colorette`’s commits. See [number of fork’s commits](https://github.com/ai/nanocolors/compare/92bf885...main).
+
 ## API Changes
 
 1. Colors support detection for top-level color functions (`colorette` later do the same).
