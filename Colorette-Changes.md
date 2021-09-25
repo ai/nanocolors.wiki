@@ -10,7 +10,7 @@ This project was started as fork of [`colorette`](https://github.com/jorgebucara
 6. Universal browser/Node.js project support.
 8. `createColors` API changes.
 
-## Policy Changes
+## Maintaining Changes
 
 1. Test project for old Node.js versions to be able to replace `chalk` in big projects.
 2. Tests for [compatibility between ESM and CJS versions](https://github.com/ai/nanocolors/blob/main/test/cjs.test.js) and various tests for [color support detection](https://github.com/ai/nanocolors/tree/main/test/environments).
