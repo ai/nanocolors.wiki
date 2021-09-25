@@ -1,6 +1,7 @@
 This project was started as fork of [`colorette`](https://github.com/jorgebucaran/colorette) 2.0.2 because of API changes in `2.x` branch.
 
-Current API differences:
+## Changes
+
 1. Colors support detection for top-level color functions (`colorette` later do the same).
 2. Color functions was rewritten for better loading performance.
 3. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility.
