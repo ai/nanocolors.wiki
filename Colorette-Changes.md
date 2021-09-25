@@ -3,11 +3,20 @@ This project was started as fork of [`colorette`](https://github.com/jorgebucara
 ## API Changes
 
 1. Colors support detection for top-level color functions (`colorette` later do the same).
-2. Color functions was rewritten for [better loading performance](https://github.com/ai/nanocolors#benchmarks).
-3. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility.
-4. Type safety fixes for disabled colors.
-5. `*Bright` colors was removed for smaller package size. They have inconsistent support and rarely used.
-6. Universal browser/Node.js project support.
+2. Color functions was rewritten for better performance.
+   ```
+   colorette     19,712,884 ops/sec
+   nanocolors    47,256,069 ops/sec
+   ```
+3. Project loading was changed for [better `require()` performance](https://github.com/ai/nanocolors#benchmarks).
+   ```
+   colorette      1.034 ms
+   nanocolors     0.486 ms
+   ```
+4. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility.
+5. Type safety fixes for disabled colors.
+6. `*Bright` colors was removed for smaller package size. They have inconsistent support and rarely used.
+7. Universal browser/Node.js project support.
 8. `createColors` API changes.
 
 ## Maintaining Changes
