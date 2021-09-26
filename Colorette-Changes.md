@@ -4,13 +4,13 @@ To respect origin project we mention the author and project in the first line of
 
 ## API Changes
 
-1. Colors support detection for top-level color functions (`colorette` later do the same).
-2. Color functions was rewritten for better performance.
+1. Colors support detection for top-level color functions (*`colorette` later does the same*).
+2. Color functions was rewritten for better performance (*`colorette` later back-ported this optimization*).
    ```
    colorette 2.0.2  19,712,884 ops/sec
    nanocolors       47,256,069 ops/sec
    ```
-3. Project loading was changed for [better `require()` performance](https://github.com/ai/nanocolors#benchmarks).
+3. Project loading was changed for [better `import` performance](https://github.com/ai/nanocolors#benchmarks).
    ```
    colorette 2.0.2  1.034 ms
    nanocolors       0.486 ms
