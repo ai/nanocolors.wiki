@@ -7,13 +7,13 @@ To respect origin project we mention the author and project in the first line of
 1. Colors support detection for top-level color functions (`colorette` later do the same).
 2. Color functions was rewritten for better performance.
    ```
-   colorette     19,712,884 ops/sec
-   nanocolors    47,256,069 ops/sec
+   colorette 2.0.2  19,712,884 ops/sec
+   nanocolors       47,256,069 ops/sec
    ```
 3. Project loading was changed for [better `require()` performance](https://github.com/ai/nanocolors#benchmarks).
    ```
-   colorette      1.034 ms
-   nanocolors     0.486 ms
+   colorette 2.0.2  1.034 ms
+   nanocolors       0.486 ms
    ```
 4. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility.
 5. Type safety fixes for disabled colors.
