@@ -15,7 +15,7 @@ To respect origin project we mention the author and project in the first line of
    colorette 2.0.2  1.034 ms
    nanocolors       0.486 ms
    ```
-4. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility.
+4. Color support detections added `--color` and `--no-color` arguments support for `chalk` compatibility  (*`colorette` later does the same*).
 5. Type safety fixes for disabled colors.
 6. `*Bright` colors was removed for smaller package size. They have inconsistent support and rarely used.
 7. Universal browser/Node.js project support.
